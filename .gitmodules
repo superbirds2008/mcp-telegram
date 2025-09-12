@@ -1,0 +1,3 @@
+[submodule "Tmux-Orchestrator"]
+	path = Tmux-Orchestrator
+	url = https://github.com/superbirds2008/Tmux-Orchestrator.git
